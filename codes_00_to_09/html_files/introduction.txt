@@ -11,3 +11,6 @@ head ----> contains heading ie meta data explaining the nature of code
 body---> actual code syntax
 
 index.html helps servers to pick up the file first
+
+we don't need to learn whole html we just learn on the go
+
