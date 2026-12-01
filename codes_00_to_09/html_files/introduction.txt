@@ -1,0 +1,13 @@
+html ---> hyper text markup lang
+
+html was invented to share the research papers
+
+<html>---> tags based language
+almost all html are containers of information
+
+<html>--(divided into)-->head and body
+
+head ----> contains heading ie meta data explaining the nature of code
+body---> actual code syntax
+
+index.html helps servers to pick up the file first
