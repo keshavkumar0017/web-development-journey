@@ -1,0 +1,27 @@
+css-cascading style sheet
+libraries for awesome designing- shadcn.ui, tailwind.css,aceternity.ui,magic.ui
+
+font is very important in designing
+2nd important is images 
+3rd important is components
+
+css has two works ---> selecting element or styling the element,
+
+
+# CSS – 4 Ways of Styling HTML
+
+1. Inline CSS:Styling directly inside an HTML tag using the style attribute.
+
+2. Internal CSS: Styling inside the style tag in the head section.
+
+3. Classes: Create a class and use it on multiple HTML elements to apply the same styling.
+
+4. External CSS: Write CSS in a separate .css file and connect it to HTML using the link tag.
+
+Quick Recall:
+- Inline = Inside tag
+- Internal = Inside head
+- Class = Reusable styling
+- External = Separate file
+
+external style sheet wins over internal style sheet
