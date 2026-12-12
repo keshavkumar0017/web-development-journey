@@ -25,3 +25,8 @@ Quick Recall:
 - External = Separate file
 
 external style sheet wins over internal style sheet
+
+
+some important concepts of css-->
+-Padding: Space inside an element, between the content and its border.
+-Margin: Space outside an element, between it and other elements.
