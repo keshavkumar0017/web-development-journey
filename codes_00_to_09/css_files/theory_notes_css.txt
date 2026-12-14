@@ -30,3 +30,31 @@ external style sheet wins over internal style sheet
 some important concepts of css-->
 -Padding: Space inside an element, between the content and its border.
 -Margin: Space outside an element, between it and other elements.
+
+#selectors in css:
+1) basic dom(hireachy) stucture-
+   div1 (Parent)
+├── h1 (Child/Sibling)
+├── p (Child/Sibling)
+├── img (Child/Sibling)
+└── div2 (Child/Sibling)
+├── p (Grandchild/Descendant)
+└── span (Grandchild/Descendant)
+
+   div1 → direct Children: h1, p, img, div2 (these 4 are Siblings)
+   div2 → direct Children: p, span (these 2 are Siblings)
+   div1 → Descendants: EVERYTHING nested inside it (its 4 children + div2's children)
+   Core Rule: All children are descendants, but not all descendants are direct children.
+   
+2) TYPES OF selectors-
+   -UNIVERSAL selectors- select EVERYTHING(usally at very top of css) - denoted by *
+   -TYPE selectors - select a certain type of element(example selecting all h1 or p in code) denoted by selected element
+   -class selectors- uses class within the code - uses .class to target the class 
+   -id selectors - uses id targeted using # (as per industrial practice one webpage should have only i id)
+   -attribute selector - uses attributes to apply properties 
+   -decendant selector - use to target specific descendants using stucture ---> child descendants{css inside}
+                         works on every descendants irrespective of the child its connected with 
+   -child selector - selects child of particular node for ex div>p selects child of div .. ignoring descendants
+   -Adjacent Sibling Selector -selects Adjacent sibling uses (+)
+   
+   
