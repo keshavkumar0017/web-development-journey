@@ -56,5 +56,22 @@ some important concepts of css-->
                          works on every descendants irrespective of the child its connected with 
    -child selector - selects child of particular node for ex div>p selects child of div .. ignoring descendants
    -Adjacent Sibling Selector -selects Adjacent sibling uses (+)
+
+
+
+
+###- BOX MODEL IN CSS--->
+    1) content box ->
+    space consumed by a element/component = space by elements + padding + border + margin
+    2) border box -->
+     space by element cotains padding and border  
    
-   
+
+#Pseudo-elements
+A CSS pseudo-element is a keyword added to a selector that lets you style a specific part of the selected element(s).
+for example --> The first line of every <p> element
+Denoted by p::first-line(selects only first line of each paragraph)
+
+• position: relative: Moves an element relative to its own original spot while keeping its original empty space reserved in the layout.
+• position: absolute: Removes an element from the normal layout flow and pins it relative to its nearest positioned parent (or the main page if none exists).
+
