@@ -1,0 +1,67 @@
+body,
+html{
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 100%;
+    }
+.container{
+    background: linear-gradient( 135deg,
+    #000000 0%,
+    #1a0033 25%,
+    #002b36 50%,
+    #33001b 75%,
+    #000000 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+}
+.content{
+    color: white;
+    text-align: center;
+    background-color:#33001b;
+    padding: 50px;
+    margin: 50px;
+    max-width:400px ;
+    border-radius: 20px;
+    box-shadow: 0 0 0 3px whitesmoke;
+}
+.logo{
+    height:90px;
+    width:90px;
+}
+h1{
+    color:#ccffe4;
+    margin-bottom: 20px;
+}
+p{
+   color: #f2d6a2; 
+   margin-bottom: 20px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+input[type ="email"]{
+    background-color:#f5c2d9;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid black ;
+    margin-bottom: 10px;
+}
+button{
+    background:#fff4e6;
+    padding: 5px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    text-decoration-style: 10px solid black;
+    transition: background color 0.4s ease-in-out;
+    box-shadow: 0 4px 50px rgb(177, 155, 155);
+
+}
+button:hover{
+    background-color:#dcbc83;
+}

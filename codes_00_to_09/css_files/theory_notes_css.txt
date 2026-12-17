@@ -75,3 +75,9 @@ Denoted by p::first-line(selects only first line of each paragraph)
 • position: relative: Moves an element relative to its own original spot while keeping its original empty space reserved in the layout.
 • position: absolute: Removes an element from the normal layout flow and pins it relative to its nearest positioned parent (or the main page if none exists).
 
+flex box--->
+justify properties-- along main axis
+align properties--- along top to bottom axix
+flex wrap -- used to make design responsive instead of distorting content it just shift it in down row at small screens
+flex direction -- direction changes
+
