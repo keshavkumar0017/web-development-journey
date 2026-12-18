@@ -60,7 +60,6 @@ button{
     text-decoration-style: 10px solid black;
     transition: background color 0.4s ease-in-out;
     box-shadow: 0 4px 50px rgb(177, 155, 155);
-
 }
 button:hover{
     background-color:#dcbc83;

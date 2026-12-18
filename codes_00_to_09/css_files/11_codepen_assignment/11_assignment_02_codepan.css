@@ -1,0 +1,108 @@
+body,
+html{
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 100%;
+    }
+.container{
+    background: linear-gradient(
+    135deg,
+    #0A0A0A 0%,
+    #720016 25%,
+    #777777 50%,
+    #B11226 75%,
+    #0A0A0A 100% );
+
+    box-shadow: 
+    0 50px 40px rgba(0, 0, 0, 0.4),
+    inset 0 10px 0 rgba(255, 255, 255, 0.1);
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+   
+}
+.content{
+    background: linear-gradient(
+    135deg, 
+    #8e1633 0%, 
+    #750014 50%, 
+    #433135 100%
+  );
+    width: 250px;
+    height: 400px;
+    margin: 0px;
+    border-radius: 20px;
+    display: grid;
+    justify-items: center;
+    grid-template-rows: auto auto;
+    row-gap: 15px;
+}
+.button{
+    background: linear-gradient(
+    135deg, 
+    #f8f8f8 0%, 
+    #e0e0e0 40%, 
+    #d0d0d0 60%, 
+    #b8b8b8 100%
+  );
+    justify-self: stretch;
+}
+.product{
+    justify-content: center;
+    color:#ccffe4;
+    font-size: 20px;
+    text-align:center;
+    margin-top: 40px;
+}
+h1{
+    color:#000000;
+    font-size: 20px;
+    text-align:center;
+}
+h3{
+    color: #720016;
+    text-align: center;
+    font-size: 18px;
+}
+.product-description {
+    position: relative;
+    top: -15px;
+}
+.button-group{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+    justify-items: center;
+}
+.buy-button{
+    width: 80%;
+    padding: 5px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #ED1B24 0%, #B30000 100%); /* PBKS Red */
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 4px 15px rgba(237, 27, 36, 0.4);
+}
+.buy-button:hover {
+   background: linear-gradient(135deg, #ff3333 0%, #d90000 100%);
+  box-shadow: 0 6px 20px rgba(237, 27, 36, 0.7);
+  transform: translateY(-3px);
+  color: #ffffff;
+}
+.wishlist{
+    width:80%;
+    padding: 5px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #F0F0F0 0%, #A7A9AC 100%); /* Metallic Silver */
+    color: #8e1633; /* Text ko Dark Maroon/Red rakha taaki contrast aaye */
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.wishlist:hover {
+  background: linear-gradient(135deg, #ffffff 0%, #C0C0C0 100%); /* Hover pe bright silver */
+  color: #ED1B24; /* Hover pe text Red ho jayega */
+  transform: translateY(-2px);
+}
