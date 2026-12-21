@@ -1,0 +1,72 @@
+body,
+html{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: linear-gradient(
+    135deg,
+    #0A0A0A 0%,
+    #720016 25%,
+    #777777 50%,
+    #B11226 75%,
+    #0A0A0A 100% );
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+   }
+   
+   .card-img-top{
+    background-color: rgb(169, 210, 208);
+   }
+   .card-body{
+    background: linear-gradient(135deg, #B11226 0%, #720016 100%) !important;
+    color: #ffffff !important;
+    border: 1px solid #ff334a !important;
+    box-shadow: 0 4px 15px rgba(177, 18, 38, 0.4);
+    color:#fffcf6
+   }
+    .list-group.list-group-flush .list-group-item {
+    background-color: #C0C0C0 !important; /* Silver color */
+    border-color: #999; /* Border bhi silver/dark grey kar lo */
+    color: #000; /* Text black rahega */
+   }
+   .buy-now{
+    width:100%;
+    padding: 5px 5px;
+    background: linear-gradient(135deg, #B11226 0%, #720016 100%) !important;
+    color: #ffffff !important;
+    border: 1px solid #ff334a !important;
+    box-shadow: 0 4px 15px rgba(177, 18, 38, 0.4);
+   }
+   .buy-now:hover{
+    background: linear-gradient(135deg, #d41530 0%, #8f001c 100%) !important;
+    transform: translateY(-2px);
+   }
+   .add-to-cart{
+    background: linear-gradient(135deg, #2c2c2c 0%, #0A0A0A 100%) !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #555555 !important;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    width:100%;
+    padding: 5px 5px;
+   }
+   .add-to-cart:hover{
+    background: linear-gradient(135deg, #444444 0%, #1a1a1a 100%) !important;
+    transform: translateY(-2px);
+   }
+   .giveaway{
+     background: linear-gradient(135deg, #D4AF37 0%, #AA7C11 100%) !important;
+    color: #000000 !important;
+    border: 1px solid #FFD700 !important;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+    font-weight: bold;
+    width: 100%;
+    padding: 5px 5px;
+   }
+   .giveaway:hover{
+    background: linear-gradient(135deg, #FFD700 0%, #C59B27 100%) !important;
+    transform: translateY(-2px);
+   }
+   

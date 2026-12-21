@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>breakpoints</title>
+    <style>
+        body{
+            background-color: brown;
+            margin: 0%;
+            padding: 0%;
+            font-family:Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content:center;
+            align-items:center;
+            height: 100vh;
+        }
+        .responsive-div{
+            width: 100%;
+            max-width: 1200px;
+            padding-bottom: 20px;
+            font-size: 30px;
+            background-color: yellow;
+            text-align: center;
+
+        }
+        @media(max-width: 600px){
+        body{
+            align-items: flex-start;
+        }
+        .responsive-div{
+            background-color: crimson;
+        }
+        }
+        @media(min-width:601px) and (max-width:750px) {
+         body{
+            align-items:flex-end;
+        }
+        .responsive-div{
+            background-color: green;
+        }
+        }
+        
+        
+    </style>
+</head>
+<body>
+    <div class="responsive-div">
+        this div changes the background color with changing space
+    </div>
+</body>
+</html>
