@@ -250,6 +250,18 @@
   .table {
     display: table;
   }
+  .min-h-0 {
+    min-height: 0px;
+  }
+  .min-h-1 {
+    min-height: var(--spacing);
+  }
+  .min-h-50 {
+    min-height: calc(var(--spacing) * 50);
+  }
+  .min-h-100 {
+    min-height: calc(var(--spacing) * 100);
+  }
   .min-h-\[100px\] {
     min-height: 100px;
   }
